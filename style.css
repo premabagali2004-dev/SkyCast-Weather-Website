@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--ink:#17243b;--muted:#71809a;--blue:#3678e8;--panel:rgba(255,255,255,.82);--line:#e8eef7}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:28px 18px 24px;font-family:'DM Sans',sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 5%,#d9eaff 0,transparent 30%),radial-gradient(circle at 95% 20%,#e5ddff 0,transparent 27%),linear-gradient(135deg,#f3f8ff,#edf1ff 55%,#f8f7ff)}
+.app{width:min(100%,940px);margin:0 auto}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:52px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:Manrope,sans-serif;font-size:1.25rem;font-weight:800;letter-spacing:-.7px}
+.brand-mark{display:grid;place-items:center;width:39px;height:39px;border-radius:13px;background:#fff;box-shadow:0 7px 20px #42618b17;color:#e9a62d;font-size:24px}
+.live-label{display:flex;align-items:center;gap:8px;color:#6c7b94;font-size:.7rem;font-weight:800;letter-spacing:1.5px}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#25b77a;box-shadow:0 0 0 4px #25b77a20}
+.intro{text-align:center;margin-bottom:25px}
+.eyebrow{font-size:.7rem;letter-spacing:2px;font-weight:800;color:var(--blue);margin:0 0 12px}
+h1,h2,p{margin-top:0}
+h1{font:800 clamp(2rem,5vw,3.15rem)/1.12 Manrope,sans-serif;letter-spacing:-1.8px;margin-bottom:10px}
+.subtitle{color:var(--muted);margin-bottom:0;font-size:.98rem}
+.search-form{display:flex;align-items:center;gap:10px;max-width:590px;margin:0 auto;background:#fff;border:1px solid #e1e9f5;border-radius:17px;padding:7px 8px 7px 16px;box-shadow:0 12px 35px #42618b12}
+.search-icon{font-size:25px;color:#8a9ab2;line-height:1;transform:rotate(-20deg)}
+input{flex:1;min-width:0;border:0;outline:0;background:transparent;padding:10px 4px;font:500 .96rem 'DM Sans',sans-serif;color:var(--ink)}
+input::placeholder{color:#9aa7ba}
+button{border:0;cursor:pointer;font:700 .9rem 'DM Sans',sans-serif;transition:transform .18s,background .18s}
+.search-form button{background:var(--blue);color:white;border-radius:12px;padding:13px 19px}
+button:hover{transform:translateY(-1px)}
+button:disabled{opacity:.6;cursor:wait;transform:none}
+.status{text-align:center;min-height:23px;margin:12px 0 19px;color:var(--muted);font-size:.83rem}
+.status.error{color:#c44949}
+.status.loading{color:var(--blue)}
+.weather-content{display:grid;gap:18px}
+.panel{background:var(--panel);border:1px solid #ffffffd9;border-radius:25px;box-shadow:0 18px 55px #42618b12;backdrop-filter:blur(12px)}
+.welcome{text-align:center;padding:45px 20px}
+.welcome-art{font-size:4rem;margin-bottom:12px}
+.welcome h2{font:800 1.35rem Manrope,sans-serif;margin-bottom:8px}
+.welcome p{max-width:420px;margin:0 auto 18px;color:var(--muted);line-height:1.6}
+.suggestion{background:#eaf1ff;color:#2d69cb;border-radius:11px;padding:10px 16px}
+.current{padding:27px 30px;display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:center}
+.location-kicker{font-size:.72rem;color:var(--muted);font-weight:700;letter-spacing:1.4px;text-transform:uppercase}
+.city-name{font:800 clamp(1.7rem,4vw,2.25rem) Manrope,sans-serif;letter-spacing:-1px;margin:7px 0 4px}
+.local-date{color:var(--muted);font-size:.88rem}
+.temperature-row{display:flex;align-items:center;gap:14px;margin:17px 0 7px}
+.weather-icon{font-size:4.6rem;line-height:1}
+.temperature{font:800 clamp(3.2rem,8vw,4.5rem)/1 Manrope,sans-serif;letter-spacing:-3px}
+.condition{font-size:1rem;font-weight:700;margin:0 0 5px}
+.feels{font-size:.84rem;color:var(--muted);margin:0}
+.current-side{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.metric{background:#f3f7fd;border:1px solid #edf2f9;border-radius:16px;padding:15px}
+.metric-label{color:var(--muted);font-size:.74rem;margin-bottom:8px}
+.metric-value{font:800 1.15rem Manrope,sans-serif}
+.metric-icon{font-size:1.05rem;margin-right:5px}
+.section-heading{display:flex;justify-content:space-between;align-items:center;margin:5px 2px 0}
+.section-heading h2{font:800 1.1rem Manrope,sans-serif;margin:0}
+.section-heading span{font-size:.78rem;color:var(--muted)}
+.forecast{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.day-card{padding:17px 10px;text-align:center}
+.day-name{font-weight:700;font-size:.84rem}
+.day-date{font-size:.72rem;color:var(--muted);margin-top:3px}
+.day-icon{font-size:2rem;margin:13px 0}
+.day-condition{font-size:.72rem;color:var(--muted);min-height:30px}
+.day-temps{display:flex;justify-content:center;gap:9px;margin-top:9px;font-size:.86rem;font-weight:800}
+.day-temps .low{color:#8a98ad;font-weight:600}
+footer{text-align:center;color:#8996aa;font-size:.75rem;margin-top:35px}
+footer a{color:#5579b6;text-decoration:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:650px){body{padding:20px 14px}.topbar{margin-bottom:38px}.current{grid-template-columns:1fr;padding:23px}.current-side{grid-template-columns:repeat(2,1fr)}.forecast{grid-template-columns:repeat(5,minmax(105px,1fr));overflow-x:auto;padding-bottom:5px}.day-card{padding:14px 8px}.section-heading{margin-top:4px}}
+@media(max-width:390px){.search-form{gap:5px;padding-left:11px}.search-form button{padding:12px}.temperature{font-size:3rem}.weather-icon{font-size:3.8rem}}
